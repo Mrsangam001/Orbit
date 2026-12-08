@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f5f3ec">
+  <meta name="description" content="Browse and flip the DVDs in the Fieldlight gallery.">
+  <title>DVD gallery — Fieldlight</title>
+  <link rel="icon" href="/favicon.png">
+  <link rel="stylesheet" href="/assets/styles.css">
+  <script type="module" src="/assets/app.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to gallery</a>
+  <header class="masthead">
+    <a class="brand" href="/"><i aria-hidden="true"></i>Fieldlight</a>
+    <button type="button" class="replay" data-replay hidden>Replay intro <span aria-hidden="true">↺</span></button>
+  </header>
+  <main id="main" class="gallery" data-gallery>
+  <div class="headline">
+    <h1>DVD Gallery</h1>
+    <p class="disc-number">DVD <b data-current>01</b> / 15 <span class="face" data-face>Front</span></p>
+  </div>
+  <div class="opening" aria-hidden="true"><span></span><p>Opening the gallery</p></div>
+  <section class="stage" data-stage aria-label="3D DVD carousel">
+    <div class="stage-view" data-stage-area role="group" aria-keyshortcuts="ArrowLeft ArrowRight Home End Enter Space" tabindex="0" aria-label="Browse with the arrow keys. Press Enter or Space to flip the selected DVD.">
+      <canvas aria-hidden="true"></canvas>
+      <span class="disc-cue" data-disc-cue aria-hidden="true" hidden></span>
+      <div class="flat-row" aria-hidden="true"><div class="flat-disc" data-offset="-2" style="--stock:#984833;--label-ink:#ffdfb3"><img src="/media/house-without-a-door.jpg" alt="" draggable="false"><b>DVD 14</b></div><div class="flat-disc" data-offset="-1" style="--stock:#3d4264;--label-ink:#eee7d2"><img src="/media/last-public-line.jpg" alt="" draggable="false"><b>DVD 15</b></div><div class="flat-disc" data-offset="0" style="--stock:#af423a;--label-ink:#ffe4a8"><img src="/media/salt-frequency.jpg" alt="" draggable="false"><b>DVD 01</b></div><div class="flat-disc" data-offset="1" style="--stock:#bcd49a;--label-ink:#283b22"><img src="/media/house-without-a-door.jpg" alt="" draggable="false"><b>DVD 02</b></div><div class="flat-disc" data-offset="2" style="--stock:#882a39;--label-ink:#ffe3ae"><img src="/media/last-public-line.jpg" alt="" draggable="false"><b>DVD 03</b></div></div>
+    </div>
+  </section>
+  <div class="gallery-foot">
+    <button type="button" class="gallery-index" data-index hidden>All DVDs <span aria-hidden="true">↗</span></button>
+    <div class="gallery-arrows" hidden data-arrows><button type="button" data-prev aria-label="Previous DVD">←</button><button type="button" data-next aria-label="Next DVD">→</button></div>
+    <div class="gallery-actions">
+      <button type="button" data-cycle aria-pressed="false" hidden>Auto browse</button>
+      <button type="button" data-flip aria-pressed="false" hidden>Flip disc</button>
+    </div>
+  </div>
+  <dialog class="disc-index" data-index-dialog aria-labelledby="index-title">
+    <div class="index-heading"><h2 id="index-title">All DVDs</h2><button type="button" data-index-close aria-label="Close DVD index">×</button></div>
+    <ol><li><button type="button" data-pick="0"><img src="/media/salt-frequency.jpg" alt="" loading="lazy"><span>DVD 01</span></button></li><li><button type="button" data-pick="1"><img src="/media/house-without-a-door.jpg" alt="" loading="lazy"><span>DVD 02</span></button></li><li><button type="button" data-pick="2"><img src="/media/last-public-line.jpg" alt="" loading="lazy"><span>DVD 03</span></button></li><li><button type="button" data-pick="3"><img src="/media/still-water-signal.jpg" alt="" loading="lazy"><span>DVD 04</span></button></li><li><button type="button" data-pick="4"><img src="/media/blue-altitude.jpg" alt="" loading="lazy"><span>DVD 05</span></button></li><li><button type="button" data-pick="5"><img src="/media/where-the-ice-opens.jpg" alt="" loading="lazy"><span>DVD 06</span></button></li><li><button type="button" data-pick="6"><img src="/media/salt-frequency.jpg" alt="" loading="lazy"><span>DVD 07</span></button></li><li><button type="button" data-pick="7"><img src="/media/house-without-a-door.jpg" alt="" loading="lazy"><span>DVD 08</span></button></li><li><button type="button" data-pick="8"><img src="/media/last-public-line.jpg" alt="" loading="lazy"><span>DVD 09</span></button></li><li><button type="button" data-pick="9"><img src="/media/still-water-signal.jpg" alt="" loading="lazy"><span>DVD 10</span></button></li><li><button type="button" data-pick="10"><img src="/media/blue-altitude.jpg" alt="" loading="lazy"><span>DVD 11</span></button></li><li><button type="button" data-pick="11"><img src="/media/where-the-ice-opens.jpg" alt="" loading="lazy"><span>DVD 12</span></button></li><li><button type="button" data-pick="12"><img src="/media/salt-frequency.jpg" alt="" loading="lazy"><span>DVD 13</span></button></li><li><button type="button" data-pick="13"><img src="/media/house-without-a-door.jpg" alt="" loading="lazy"><span>DVD 14</span></button></li><li><button type="button" data-pick="14"><img src="/media/last-public-line.jpg" alt="" loading="lazy"><span>DVD 15</span></button></li></ol>
+  </dialog>
+  <p class="sr" role="status" data-status></p>
+</main>
+</body>
+</html>

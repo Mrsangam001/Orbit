@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200">
+  <defs>
+    <linearGradient id="night" x2=".12" y2="1"><stop stop-color="#101b35"/><stop offset=".54" stop-color="#344b63"/><stop offset="1" stop-color="#b46a4d"/></linearGradient>
+    <radialGradient id="moon"><stop stop-color="#f4e4bc" stop-opacity=".95"/><stop offset="1" stop-color="#f4e4bc" stop-opacity="0"/></radialGradient>
+    <linearGradient id="water" x2="0" y2="1"><stop stop-color="#e8bb85" stop-opacity=".7"/><stop offset="1" stop-color="#17253d" stop-opacity="0"/></linearGradient>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values=".5 0 0 0 .1 .5 0 0 0 .1 .5 0 0 0 .1 0 0 0 .15 0"/></filter>
+  </defs>
+  <rect width="1200" height="1200" fill="url(#night)"/>
+  <circle cx="813" cy="350" r="330" fill="url(#moon)"/>
+  <circle cx="813" cy="350" r="96" fill="#f0ddb9" opacity=".82"/>
+  <path d="M0 780 175 548l150 170 181-298 193 335 149-207 157 205 195-250v697H0Z" fill="#18263b" opacity=".88"/>
+  <path d="M0 846q255-43 514 0t686-5v359H0Z" fill="#142139"/>
+  <path d="M790 447 725 1200h222L846 447Z" fill="url(#water)" opacity=".5"/>
+  <path d="M0 1002q234-34 443 2t392-4 365 0" fill="none" stroke="#f0c28d" stroke-opacity=".48" stroke-width="5"/>
+  <path d="M111 172h978M111 1028h978" stroke="#eadabd" stroke-opacity=".19" stroke-width="2"/>
+  <rect width="1200" height="1200" filter="url(#grain)" opacity=".25"/>
+</svg>

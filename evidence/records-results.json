@@ -1,0 +1,236 @@
+{
+  "records-desktop": {
+    "evidence": "ev_bcc8186a6effa76b94ee40dff8078d3631b1eebae09ad58d2c1e4ae1c6ae9e65",
+    "steps": [
+      [
+        "scenario_start",
+        "completed"
+      ],
+      [
+        "settle",
+        "completed"
+      ],
+      [
+        "tap_dvd",
+        "completed"
+      ],
+      [
+        "playing",
+        "completed"
+      ]
+    ],
+    "events": [],
+    "view": {
+      "sha256": "24253c901e6ce71ac2fa330d35d098c8a4a475a880a27a28fd8c3693d1c51737",
+      "bytes": 1034,
+      "text": "- document:\n  - link \"Skip to content\":\n    - /url: \"#main\"\n  - banner:\n    - link \"Fieldlight Records\":\n      - /url: /\n      - text: Fieldlight\n      - emphasis: Records\n    - navigation \"Main\":\n      - link \"Player\":\n        - /url: /\n      - link \"Tracklist\":\n        - /url: /archive/\n      - button \"Add music\"\n  - main:\n    - text: Listening room\n    - heading \"Tidal Echo\" [level=1]\n    - paragraph: Mara Vale\n    - term: Genre\n    - definition: Ambient dub\n    - term: Tempo\n    - definition: 82 BPM\n    - region \"3D music disc carousel\":\n      - group \"Click a disc or press Enter to play. Swipe or use the arrow keys to browse. Press Space to flip.\"\n    - text: Disc 01 / 06 Swipe to browse · Tap a disc to play\n    - button \"Flip disc\"\n    - region \"Audio player\":\n      - strong: Tidal Echo\n      - text: Mara Vale\n      - button \"Previous track\"\n      - button \"Pause track\"\n      - button \"Next track\"\n      - status: 0:01\n      - slider \"Playback position\": \"2\"\n      - status: 0:47\n      - button \"Mute\"\n    - status"
+    }
+  },
+  "records-mobile": {
+    "evidence": "ev_a6d26c237776853df712bcdb0bf99824ad4da0aff592a30a388907fd7fc151d6",
+    "steps": [
+      [
+        "scenario_start",
+        "completed"
+      ],
+      [
+        "settle",
+        "completed"
+      ]
+    ],
+    "events": [],
+    "view": {
+      "sha256": "9a9da06d0268057cc972041f510d5502c4647f61b18297612ffa52ed2f370718",
+      "bytes": 1007,
+      "text": "- document:\n  - link \"Skip to content\":\n    - /url: \"#main\"\n  - banner:\n    - link \"Fieldlight Records\":\n      - /url: /\n      - text: Fieldlight\n    - navigation \"Main\":\n      - link \"Player\":\n        - /url: /\n      - link \"Tracklist\":\n        - /url: /archive/\n      - button \"Add music\"\n  - main:\n    - text: Listening room\n    - heading \"Tidal Echo\" [level=1]\n    - paragraph: Mara Vale\n    - term: Genre\n    - definition: Ambient dub\n    - term: Tempo\n    - definition: 82 BPM\n    - region \"3D music disc carousel\":\n      - group \"Click a disc or press Enter to play. Swipe or use the arrow keys to browse. Press Space to flip.\"\n    - text: Disc 01 / 06 Swipe to browse · Tap a disc to play\n    - button \"Flip disc\"\n    - region \"Audio player\":\n      - strong: Tidal Echo\n      - text: Mara Vale\n      - button \"Previous track\"\n      - button \"Play track\"\n      - button \"Next track\"\n      - status: 0:00\n      - slider \"Playback position\": \"0\"\n      - status: 0:47\n      - button \"Mute\"\n    - status"
+    }
+  },
+  "records-tablet": {
+    "evidence": "ev_a88ef2c655e6d7b842fd73309ab7b0724e9beb011f093fb910589a858f18c265",
+    "steps": [
+      [
+        "scenario_start",
+        "completed"
+      ],
+      [
+        "settle",
+        "completed"
+      ]
+    ],
+    "events": [],
+    "view": {
+      "sha256": "75e420deca7afe8307b9abac0bef63869c5638f4be0c8b9980198ff67379ca02",
+      "bytes": 1033,
+      "text": "- document:\n  - link \"Skip to content\":\n    - /url: \"#main\"\n  - banner:\n    - link \"Fieldlight Records\":\n      - /url: /\n      - text: Fieldlight\n      - emphasis: Records\n    - navigation \"Main\":\n      - link \"Player\":\n        - /url: /\n      - link \"Tracklist\":\n        - /url: /archive/\n      - button \"Add music\"\n  - main:\n    - text: Listening room\n    - heading \"Tidal Echo\" [level=1]\n    - paragraph: Mara Vale\n    - term: Genre\n    - definition: Ambient dub\n    - term: Tempo\n    - definition: 82 BPM\n    - region \"3D music disc carousel\":\n      - group \"Click a disc or press Enter to play. Swipe or use the arrow keys to browse. Press Space to flip.\"\n    - text: Disc 01 / 06 Swipe to browse · Tap a disc to play\n    - button \"Flip disc\"\n    - region \"Audio player\":\n      - strong: Tidal Echo\n      - text: Mara Vale\n      - button \"Previous track\"\n      - button \"Play track\"\n      - button \"Next track\"\n      - status: 0:00\n      - slider \"Playback position\": \"0\"\n      - status: 0:47\n      - button \"Mute\"\n    - status"
+    }
+  },
+  "records-import": {
+    "evidence": "ev_bf6c5856de114dff82c35778566b75359650abbff602ac548d517e13a9f38852",
+    "steps": [
+      [
+        "scenario_start",
+        "completed"
+      ],
+      [
+        "settle",
+        "completed"
+      ],
+      [
+        "open_import",
+        "completed"
+      ]
+    ],
+    "events": [],
+    "view": {
+      "sha256": "6c981ab81fa3b8b950801708802a485155124c59e883f0335db0f19fe56a589c",
+      "bytes": 1494,
+      "text": "- document:\n  - link \"Skip to content\":\n    - /url: \"#main\"\n  - banner:\n    - link \"Fieldlight Records\":\n      - /url: /\n      - text: Fieldlight\n      - emphasis: Records\n    - navigation \"Main\":\n      - link \"Player\":\n        - /url: /\n      - link \"Tracklist\":\n        - /url: /archive/\n      - button \"Add music\"\n  - main:\n    - text: Listening room\n    - heading \"Tidal Echo\" [level=1]\n    - paragraph: Mara Vale\n    - term: Genre\n    - definition: Ambient dub\n    - term: Tempo\n    - definition: 82 BPM\n    - region \"3D music disc carousel\":\n      - group \"Click a disc or press Enter to play. Swipe or use the arrow keys to browse. Press Space to flip.\"\n    - text: Disc 01 / 06 Swipe to browse · Tap a disc to play\n    - button \"Flip disc\"\n    - region \"Audio player\":\n      - strong: Tidal Echo\n      - text: Mara Vale\n      - button \"Previous track\"\n      - button \"Play track\"\n      - button \"Next track\"\n      - status: 0:00\n      - slider \"Playback position\": \"0\"\n      - status: 0:47\n      - button \"Mute\"\n    - status\n  - dialog \"Add music\":\n    - text: Your library\n    - button \"Close add music\": ×\n    - heading \"Add music\" [level=2]\n    - paragraph: Choose an audio file to make a disc. It stays in this browser on this device.\n    - strong: Audio file\n    - button \"Audio file\"\n    - text: Track title\n    - textbox \"Track title\":\n      - /placeholder: Song title\n    - text: Artist\n    - textbox \"Artist\":\n      - /placeholder: Unknown artist\n    - button \"Add to player\""
+    }
+  },
+  "records-narrow": {
+    "evidence": "ev_33f7c31ee7cc271a5d4ed6bc58d1131b9c1381464081a23087bde5bb177f6930",
+    "steps": [
+      [
+        "scenario_start",
+        "completed"
+      ],
+      [
+        "settle",
+        "completed"
+      ]
+    ],
+    "events": [],
+    "view": {
+      "sha256": "9a9da06d0268057cc972041f510d5502c4647f61b18297612ffa52ed2f370718",
+      "bytes": 1007,
+      "text": "- document:\n  - link \"Skip to content\":\n    - /url: \"#main\"\n  - banner:\n    - link \"Fieldlight Records\":\n      - /url: /\n      - text: Fieldlight\n    - navigation \"Main\":\n      - link \"Player\":\n        - /url: /\n      - link \"Tracklist\":\n        - /url: /archive/\n      - button \"Add music\"\n  - main:\n    - text: Listening room\n    - heading \"Tidal Echo\" [level=1]\n    - paragraph: Mara Vale\n    - term: Genre\n    - definition: Ambient dub\n    - term: Tempo\n    - definition: 82 BPM\n    - region \"3D music disc carousel\":\n      - group \"Click a disc or press Enter to play. Swipe or use the arrow keys to browse. Press Space to flip.\"\n    - text: Disc 01 / 06 Swipe to browse · Tap a disc to play\n    - button \"Flip disc\"\n    - region \"Audio player\":\n      - strong: Tidal Echo\n      - text: Mara Vale\n      - button \"Previous track\"\n      - button \"Play track\"\n      - button \"Next track\"\n      - status: 0:00\n      - slider \"Playback position\": \"0\"\n      - status: 0:47\n      - button \"Mute\"\n    - status"
+    }
+  },
+  "records-index": {
+    "evidence": "ev_74704ac27fb4561210ca6ef3e3614497356fcf41d69c5f1553cffbfb1c9ec9ef",
+    "steps": [
+      [
+        "scenario_start",
+        "completed"
+      ],
+      [
+        "filter",
+        "completed"
+      ]
+    ],
+    "events": [],
+    "view": {
+      "sha256": "dca66e458eb5851e13a50a62fe0c524f79d2d6354c66dbdb5e923986a03bce6e",
+      "bytes": 720,
+      "text": "- document:\n  - link \"Skip to content\":\n    - /url: \"#main\"\n  - banner:\n    - link \"Fieldlight Records\":\n      - /url: /\n      - text: Fieldlight\n      - emphasis: Records\n    - navigation \"Main\":\n      - link \"Player\":\n        - /url: /\n      - link \"Tracklist\":\n        - /url: /archive/\n      - button \"Add music\"\n  - main:\n    - text: Fieldlight Records\n    - heading \"Tracklist\" [level=1]\n    - text: Find a track\n    - searchbox \"Find a track\": Fenn\n    - list:\n      - listitem:\n        - link \"03 Glasshouse Fenn & Fern Dream pop 0:41\":\n          - /url: /track/glasshouse/\n          - text: \"03\"\n          - strong: Glasshouse\n          - text: Fenn & Fern Dream pop\n          - time: 0:41\n    - status: 1 track"
+    }
+  },
+  "records-flow": {
+    "evidence": "ev_eeacbc79ab3e7eb7a00ff83c523a38de52592dd3b45568c190cd3a161a70935f",
+    "steps": [
+      [
+        "scenario_start",
+        "completed"
+      ],
+      [
+        "run",
+        "completed"
+      ],
+      [
+        "settled",
+        "completed"
+      ]
+    ],
+    "events": [],
+    "view": {
+      "sha256": "f93cc56bfbc6a2f149e2a3a49914ff6de301aa5906a3b581dfebd4f890f1fbee",
+      "bytes": 1413,
+      "text": "- document:\n  - link \"Skip to content\":\n    - /url: \"#main\"\n  - banner:\n    - link \"Fieldlight Records\":\n      - /url: /\n      - text: Fieldlight\n      - emphasis: Records\n    - navigation \"Main\":\n      - link \"Player\":\n        - /url: /\n      - link \"Tracklist\":\n        - /url: /archive/\n      - button \"Add music\"\n  - main:\n    - text: Listening room\n    - heading \"Demo Take\" [level=1]\n    - paragraph: Studio Trio\n    - term: Genre\n    - definition: Personal library\n    - term: Length\n    - definition: 0:33\n    - region \"3D music disc carousel\":\n      - group \"Click a disc or press Enter to play. Swipe or use the arrow keys to browse. Press Space to flip.\"\n    - text: Disc 07 / 07 Swipe to browse · Tap a disc to play\n    - button \"Flip disc\"\n    - region \"Audio player\":\n      - strong: Demo Take\n      - text: Studio Trio\n      - button \"Previous track\"\n      - button \"Pause track\"\n      - button \"Next track\"\n      - status: 0:04\n      - slider \"Playback position\": \"4.7\"\n      - status: 0:33\n      - button \"Unmute\" [pressed]\n    - status: Demo Take by Studio Trio\n  - button \"Player checks passed\"\n  - status: / original audio decoding / audio-reactive frequency bands / swipe left plays next / swipe right plays previous / flip / audio seek / pause and wrap / mute / title from filename / personal disc added / local deep link / personal audio decoding / personal song persisted / viewport width"
+    }
+  },
+  "records-side": {
+    "evidence": "ev_84d8730ad031bc5f984b543881214281ea5831aa438a1f9967c81e1c6ba98b08",
+    "steps": [
+      [
+        "scenario_start",
+        "completed"
+      ],
+      [
+        "settle",
+        "completed"
+      ],
+      [
+        "click_neighbor",
+        "completed"
+      ],
+      [
+        "settle_music",
+        "completed"
+      ]
+    ],
+    "events": [],
+    "view": {
+      "sha256": "755d48f784bc6048a2e358d5bb4d3bc44f2777f76a949c7f7f84b76702709b2f",
+      "bytes": 1079,
+      "text": "- document:\n  - link \"Skip to content\":\n    - /url: \"#main\"\n  - banner:\n    - link \"Fieldlight Records\":\n      - /url: /\n      - text: Fieldlight\n      - emphasis: Records\n    - navigation \"Main\":\n      - link \"Player\":\n        - /url: /\n      - link \"Tracklist\":\n        - /url: /archive/\n      - button \"Add music\"\n  - main:\n    - text: Listening room\n    - heading \"Salt Frequency\" [level=1]\n    - paragraph: Oriel Waves\n    - term: Genre\n    - definition: Desert house\n    - term: Tempo\n    - definition: 112 BPM\n    - region \"3D music disc carousel\":\n      - group \"Click a disc or press Enter to play. Swipe or use the arrow keys to browse. Press Space to flip.\"\n    - text: Disc 02 / 06 Swipe to browse · Tap a disc to play\n    - button \"Flip disc\"\n    - region \"Audio player\":\n      - strong: Salt Frequency\n      - text: Oriel Waves\n      - button \"Previous track\"\n      - button \"Pause track\"\n      - button \"Next track\"\n      - status: 0:01\n      - slider \"Playback position\": \"1\"\n      - status: 0:35\n      - button \"Mute\"\n    - status: Salt Frequency by Oriel Waves"
+    }
+  },
+  "records-restore": {
+    "evidence": "ev_95af152f262eadf70be9180dd8fd45c91aded281bd1db4e9e3d293271b0672eb",
+    "steps": [
+      [
+        "scenario_start",
+        "completed"
+      ],
+      [
+        "run",
+        "completed"
+      ],
+      [
+        "settled",
+        "completed"
+      ],
+      [
+        "index",
+        "completed"
+      ],
+      [
+        "reopen",
+        "completed"
+      ],
+      [
+        "restore",
+        "completed"
+      ]
+    ],
+    "events": [],
+    "view": {
+      "sha256": "ab944593366f10b7f056a423fc64499615f30344bab2d5b00d2fc3608878940a",
+      "bytes": 933,
+      "text": "- document:\n  - link \"Skip to content\":\n    - /url: \"#main\"\n  - banner:\n    - link \"Fieldlight Records\":\n      - /url: /\n      - text: Fieldlight\n      - emphasis: Records\n    - navigation \"Main\":\n      - link \"Player\":\n        - /url: /\n      - link \"Tracklist\":\n        - /url: /archive/\n      - button \"Add music\"\n  - main:\n    - text: Listening room\n    - heading \"Demo Take\" [level=1]\n    - paragraph: Studio Trio\n    - term: Genre\n    - definition: Personal library\n    - term: Length\n    - definition: 0:33\n    - region \"3D music disc carousel\"\n    - text: Disc 07 / 07 ↔ Swipe to browse\n    - button \"Flip disc\"\n    - region \"Audio player\":\n      - strong: Demo Take\n      - text: Studio Trio\n      - button \"Previous track\"\n      - button \"Play track\"\n      - button \"Next track\"\n      - status: 0:00\n      - slider \"Playback position\": \"0\"\n      - status: 0:33\n      - button \"Mute\"\n    - status: Demo Take by Studio Trio"
+    }
+  },
+  "records-fallback": {
+    "evidence": "ev_c99382e09bc00b2bcd7b35545b728d04dba58bdc0731f635b4ef994d5d0aa0b7",
+    "steps": [
+      [
+        "scenario_start",
+        "completed"
+      ],
+      [
+        "run",
+        "completed"
+      ],
+      [
+        "settled",
+        "completed"
+      ]
+    ],
+    "events": [],
+    "view": {
+      "sha256": "e725c89666840021d69a80474d63c4d668b3883228c945dbdbd02aa45c76ddca",
+      "bytes": 1302,
+      "text": "- document:\n  - link \"Skip to content\":\n    - /url: \"#main\"\n  - banner:\n    - link \"Fieldlight Records\":\n      - /url: /\n      - text: Fieldlight\n    - navigation \"Main\":\n      - link \"Player\":\n        - /url: /\n      - link \"Tracklist\":\n        - /url: /archive/\n      - button \"Add music\"\n  - main:\n    - text: Listening room\n    - heading \"Tidal Echo\" [level=1]\n    - paragraph: Mara Vale\n    - term: Genre\n    - definition: Ambient dub\n    - term: Tempo\n    - definition: 82 BPM\n    - region \"3D music disc carousel\":\n      - group \"Click a disc or press Enter to play. Swipe or use the arrow keys to browse. Press Space to flip.\"\n    - text: Disc 01 / 06 Swipe to browse · Tap a disc to play\n    - button \"Flip disc\"\n    - region \"Audio player\":\n      - strong: Tidal Echo\n      - text: Mara Vale\n      - button \"Previous track\"\n      - button \"Play track\"\n      - button \"Next track\"\n      - status: 0:00\n      - slider \"Playback position\": \"0\"\n      - status: 0:47\n      - button \"Mute\"\n    - status: Tidal Echo by Mara Vale\n  - button \"Fallback checks passed\"\n  - status: / reduced motion uses the flat renderer / keyboard wraparound / keyboard flip / automatic advance at media end / invalid audio gives feedback without changing library / close import / width 320 / 320 SMALL::462,SMALL::676"
+    }
+  }
+}
